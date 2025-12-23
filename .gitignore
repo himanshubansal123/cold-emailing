@@ -1,0 +1,22 @@
+# ---------- DOTNET ----------
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.log
+
+# ---------- NODE ----------
+node_modules/
+dist/
+build/
+
+# ---------- ENV ----------
+.env
+.env.local
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+
+

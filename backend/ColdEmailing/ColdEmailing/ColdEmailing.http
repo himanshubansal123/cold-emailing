@@ -1,0 +1,6 @@
+@ColdEmailing_HostAddress = http://localhost:5105
+
+GET {{ColdEmailing_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
