@@ -72,7 +72,7 @@ namespace ColdEmailing.Services
                         });
                     }
                 }
-
+                   
                 await _context.SaveChangesAsync();
 
                 // ⏳ Delay to avoid SMTP throttling
