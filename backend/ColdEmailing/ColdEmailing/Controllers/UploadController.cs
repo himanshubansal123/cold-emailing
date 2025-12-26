@@ -2,6 +2,7 @@
 using ColdEmailing.Dtos;
 using ColdEmailing.Models;
 using ColdEmailing.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ColdEmailing.Controllers
@@ -19,6 +20,7 @@ namespace ColdEmailing.Controllers
             _excelService = excelService;
         }
 
+        [Authorize]
         [HttpPost("excel")]
         public async Task<IActionResult> UploadExcel(IFormFile file)
         {
@@ -62,6 +64,7 @@ namespace ColdEmailing.Controllers
             });
         }
 
+        [Authorize]
         [HttpPost("attachments")]
         public async Task<IActionResult> UploadAttachments(
             [FromForm] AttachmentUploadDto dto,
@@ -97,6 +100,8 @@ namespace ColdEmailing.Controllers
             return Ok("Resume and Cover Letter uploaded successfully");
         }
 
+
+        [Authorize]
         [HttpGet("resume/download")]
         public IActionResult DownloadResume([FromServices] AttachmentQueryService service)
         {

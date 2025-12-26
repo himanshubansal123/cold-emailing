@@ -11,6 +11,7 @@ namespace ColdEmailing.Data
         public DbSet<EmailAttachment> Email_attachments { get; set; }
         public DbSet<EmailLog> Email_Logs { get; set; }
         public DbSet<EmailTemplate> Email_Templates { get; set; }
+        public DbSet<Users> Users { get; set; }
 
     }
 }

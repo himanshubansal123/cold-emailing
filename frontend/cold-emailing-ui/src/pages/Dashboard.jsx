@@ -3,6 +3,7 @@ import {api} from "../api/axios";
 import StatCard from "../components/StatCard";
 import EmailTable from "../components/EmailTable";
 
+
 export default function Dashboard() {
   const [emails, setEmails] = useState([]);
 
@@ -22,6 +23,7 @@ export default function Dashboard() {
 
   return (
     <>
+
       <h2 className="text-2xl font-bold mb-6">Dashboard</h2>
 
       {/* Stats Cards */}

@@ -23,7 +23,7 @@ export default function Layout() {
           >
             <Menu />
           </button>
-          <h1 className="text-lg font-semibold">Cold Emailing</h1>
+        <Navbar />
         </div>
 
         <main className="flex-1 p-6 bg-gray-100">

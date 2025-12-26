@@ -1,11 +1,12 @@
 ﻿using ColdEmailing.Dtos;
 using ColdEmailing.Models;
 using ColdEmailing.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ColdEmailing.Controllers
 {
-    [ApiController]
+    [Authorize]
     [Route("api/templates")]
     public class EmailTemplateController : Controller
     {
@@ -16,12 +17,15 @@ namespace ColdEmailing.Controllers
             _service = service;
         }
 
+
+        
         [HttpGet("Get")]
         public async Task<IActionResult> GetAll()
         {
             return Ok(await _service.GetAllAsync());
         }
 
+       
         [HttpPost("Add")]
      
         public async Task<IActionResult> Create(CreateEmailTemplateDto dto)
@@ -39,8 +43,8 @@ namespace ColdEmailing.Controllers
             return Ok("Template created successfully");
         }
 
-        
 
+     
         [HttpPut("update/{id}")]
         public async Task<IActionResult> Update(int id, UpdateEmailTemplateDto dto)
         {
@@ -48,6 +52,7 @@ namespace ColdEmailing.Controllers
             return Ok("Template updated successfully");
         }
 
+        
         [HttpDelete("delete/{id}")]
         public async Task<IActionResult> Delete(int id)
         {
